@@ -1,0 +1,19 @@
+# Public GitHub repository keeps ONLY docs & licenses (no source code, no backups).
+# Compiled standalone VENOM.exe + VENOM-core-v*.zip are published in GitHub Releases!
+source/
+port/
+backups/
+release-staging/
+Publish-To-GitHub.cmd
+Start.cmd
+Warm-Shaders.cmd
+Optimize-Windows-And-RAM.cmd
+ModMenu-F5.cmd
+*.exe
+*.obj
+*.res
+*.log
+*.dmp
+*.tmp
+*.rpf
+*.zip
