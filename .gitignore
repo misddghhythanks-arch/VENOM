@@ -5,6 +5,7 @@ port/
 backups/
 release-staging/
 Publish-To-GitHub.cmd
+Rebuild-Portable-And-Publish.cmd
 Start.cmd
 Warm-Shaders.cmd
 Optimize-Windows-And-RAM.cmd
