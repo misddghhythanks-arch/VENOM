@@ -30,3 +30,12 @@ The Full HD profile caps both higher entries of the guest's SDR mode list at 192
 The optional VICTORY_SKIP_UNUSED_STAMPS experiment is disabled by default. Its guarded path skips writes to a redundant page-generation table only with compatible journal settings. The recorded profile logs whether these guards enabled the change.
 
 Optional, off by default: MFG Unlocker (github.com/dashdogy/MFG-Unlocker, MIT, by its author, not part of VENOM) is downloaded on request from its own release v1.7.2, checked against the SHA-256 the author published, and loaded before Streamline (VENOM_MFG_UNLOCKER=1 / VENOM_FORCE_3X_RTX40=1). Loading it the way VIctory-NVIDIA does is ported from VIctory-NVIDIA (GPL-3.0-or-later). It is not made or supported by NVIDIA.
+
+## foxhound (readmet3xt-lab/foxhound, GPL-3.0-or-later)
+
+The engine's Windows 10 support (apps/victory/src/agility.rs and build.rs: the D3D12SDKVersion / D3D12SDKPath
+exports and the delay-loaded d3d12.dll) is taken from foxhound, whose version matching follows
+trustno1-coder/VIctory-NVIDIA. On Windows 10, Start.ps1 fetches Microsoft's D3D12 Agility SDK runtime
+(D3D12Core.dll, package Microsoft.Direct3D.D3D12 1.620.2 from nuget.org) onto the player's PC and keeps it only when
+it is validly signed by Microsoft; it is not shipped with VENOM and stays under Microsoft's licence (LICENSE.txt beside it).
+
